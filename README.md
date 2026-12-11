@@ -11,7 +11,6 @@ Live site → [GitHub Pages URL after deploy]
 ```
 GentlemensBeerShop/
 ├── index.html          ← Main website (single-page)
-├── brand-kit.html      ← Brand identity reference guide
 ├── Assets/
 │   ├── 01_Logos/               Logo files (PNG + production PDFs)
 │   ├── 02_Photography/
@@ -23,6 +22,10 @@ GentlemensBeerShop/
 │   ├── 06_Print_Production/     Print-ready PDFs (excluded from repo — see .gitignore)
 │   └── 08_ArtWork/              Illustration assets
 ```
+
+## Brand assets
+
+Brand identity, original photos and print files are kept in a private repository, not here. This repository holds only web-optimised files.
 
 ## Local development
 
